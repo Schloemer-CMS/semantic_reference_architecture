@@ -67,28 +67,22 @@ Portable Init Sequence
 
 ## ::public_package_map
 
-Diese öffentliche Root-Datei verweist nur auf die öffentlich freigegebenen Referenzbestandteile:
+### Direkt in diesem GitHub-Repository
 
-`README.md`
-= öffentliche Einstiegserklärung
+- [README.md](README.md) erläutert die öffentliche Referenz.
+- [CITATION.cff](CITATION.cff) enthält die maschinenlesbaren Zitationsangaben.
+- [sra_notation_evolution_insert_v0_1.md](sra_notation_evolution_insert_v0_1.md) dokumentiert Herkunft und Entwicklungslinie.
 
-`CITATION.cff`
-= maschinenlesbare Zitierdatei
+### Weitere Bezeichnungen aus der Paketübersicht
 
-`LICENSE`
-= Lizenzhinweis für die öffentliche Referenzfassung
+Die folgenden vier Bezeichnungen gehören zur bisherigen Paketbeschreibung. Im Hauptzweig dieses Repositories liegen dafür keine eigenen Dateien vor.
 
-`DOI_RECORD_NOTE_20735933.md`
-= DOI- und Zenodo-Bezug
+- `LICENSE` – Lizenzhinweis für die öffentliche Referenzfassung
+- `DOI_RECORD_NOTE_20735933.md` – DOI- und Zenodo-Bezug
+- `semantic_reference_architecture_public_overview_v0_2.md` – öffentliche Kurzfassung der Referenzarchitektur
+- `PUBLIC_BOUNDARY_NOTE_20735933.md` – Abgrenzung zur nicht öffentlichen Implementierung
 
-`sra_notation_evolution_insert_v0_1.md`
-= Provenance- und Entwicklungslinienabschnitt
-
-`semantic_reference_architecture_public_overview_v0_2.md`
-= öffentliche Kurzfassung der Referenzarchitektur
-
-`PUBLIC_BOUNDARY_NOTE_20735933.md`
-= Abgrenzung zwischen öffentlicher Referenz und nicht öffentlicher Implementierungslogik
+Der [Zenodo-Eintrag zur Referenzarchitektur](https://zenodo.org/records/20735933) führt zur zugehörigen Publikation.
 
 ## ::implementation_boundary
 
